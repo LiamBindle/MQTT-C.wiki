@@ -1,1 +1,1 @@
-# Find MQTT-C's documentation [here](https://liambindle.ca/MQTT-C/).
+# Find the documentation for MQTT-C [here](https://liambindle.ca/MQTT-C/).
